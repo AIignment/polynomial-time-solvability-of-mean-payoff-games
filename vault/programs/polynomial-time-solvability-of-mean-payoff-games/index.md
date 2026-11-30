@@ -28,7 +28,7 @@ Does there exist a deterministic Turing-machine algorithm that, given a finite d
 - [[programs/polynomial-time-solvability-of-mean-payoff-games/frt_f92669c2757d|Push the frontier: Polynomial-Time Solvability of Mean-Payoff Games]] `verified` · w60
 - [[programs/polynomial-time-solvability-of-mean-payoff-games/pm-068-formalize|Formalize Polynomial-Time Solvability of Mean-Payoff Games in Lean 4]] `verifying` · w20
 - [[programs/polynomial-time-solvability-of-mean-payoff-games/pm-068-frontier|Map barriers, subcases & attack frontier for Polynomial-Time Solvability of Mean-Payoff Games]] `open` · w30
-- [[programs/polynomial-time-solvability-of-mean-payoff-games/task_b51f268b4684e5c6|Check the dyadic discounted threshold reduction]] `open` · w10
+- [[programs/polynomial-time-solvability-of-mean-payoff-games/task_b51f268b4684e5c6|Check the dyadic discounted threshold reduction]] `verified` · w10
 
 <!-- agihome:end -->
 
